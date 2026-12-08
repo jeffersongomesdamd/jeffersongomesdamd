@@ -125,8 +125,8 @@ A regression project comparing Random Forest, Gradient Boosting, and Linear Regr
 ## ⚙️ &nbsp;GitHub Analytics
 
 <p align="left">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=jeffersongomesdamd&show_icons=true&theme=transparent&hide_border=true" alt="Jefferson Gomes' GitHub stats" />
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jeffersongomesdamd&layout=compact&theme=transparent&hide_border=true" alt="Most used languages" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=jeffersongomesdamd&theme=github_dark" alt="Jefferson Gomes' GitHub stats" />
+  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=jeffersongomesdamd&theme=github_dark" alt="Most used languages" />
 </p>
 
 ---
