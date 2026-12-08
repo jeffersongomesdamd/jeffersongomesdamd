@@ -13,7 +13,7 @@
   - Development of software, heuristics, and AI models focused on **text data processing and natural language**, applied to **Facilities Management**.  
 - 🌱 Currently deepening my studies in **Artificial Intelligence**  
 - 💬 Ask me about **Python, Power BI, Data Science, and AI Applications**  
-- 👨‍💻 More at my [Website](https://portfolio-jefferson.w3spaces.com)
+- 👨‍💻 More at my [Website](https://jeffersongomesdamd.github.io/)
 
 <br><br>
 
